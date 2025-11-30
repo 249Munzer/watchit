@@ -1,0 +1,100 @@
+{
+  "summary": {
+    "total_tests": 15,
+    "passed_tests": 15,
+    "success_rate": "100.0%",
+    "timestamp": "2025-11-30T11:16:02.975742"
+  },
+  "detailed_results": [
+    {
+      "test": "User Registration",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T11:15:58.109823"
+    },
+    {
+      "test": "User Login",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T11:15:58.603396"
+    },
+    {
+      "test": "Get Current User",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T11:15:58.783722"
+    },
+    {
+      "test": "Get Trending Movies",
+      "status": "PASS",
+      "details": "Status: 200, Results: 0 items",
+      "timestamp": "2025-11-30T11:15:58.923411"
+    },
+    {
+      "test": "Get Popular Movies",
+      "status": "PASS",
+      "details": "Status: 200, Results: 0 items",
+      "timestamp": "2025-11-30T11:15:59.002686"
+    },
+    {
+      "test": "Get Trending Series",
+      "status": "PASS",
+      "details": "Status: 200, Results: 0 items",
+      "timestamp": "2025-11-30T11:15:59.081726"
+    },
+    {
+      "test": "Get Popular Series",
+      "status": "PASS",
+      "details": "Status: 200, Results: 0 items",
+      "timestamp": "2025-11-30T11:15:59.199030"
+    },
+    {
+      "test": "Get Top Anime",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T11:15:59.907777"
+    },
+    {
+      "test": "Get Seasonal Anime",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T11:16:00.976287"
+    },
+    {
+      "test": "Get Empty Watchlist",
+      "status": "PASS",
+      "details": "Status: 200, Items: 0",
+      "timestamp": "2025-11-30T11:16:01.317190"
+    },
+    {
+      "test": "Add to Watchlist",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T11:16:01.567034"
+    },
+    {
+      "test": "Get Watchlist with Items",
+      "status": "PASS",
+      "details": "Status: 200, Items: 1",
+      "timestamp": "2025-11-30T11:16:01.781685"
+    },
+    {
+      "test": "Check Item in Watchlist",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T11:16:01.994592"
+    },
+    {
+      "test": "Remove from Watchlist",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T11:16:02.101291"
+    },
+    {
+      "test": "Search Content",
+      "status": "PASS",
+      "details": "Status: 200",
+      "timestamp": "2025-11-30T11:16:02.973033"
+    }
+  ]
+}
