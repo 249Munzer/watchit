@@ -100,7 +100,10 @@ export default function ContentCard({ content, type, onClick, showRemove = false
             <Button
               data-testid={`play-btn-${content.id || content.mal_id}`}
               size="lg"
-              onClick={onClick}
+              onClick={(e) => {
+                e.stopPropagation();
+                onClick();
+              }}
               className="bg-cyan-500 hover:bg-cyan-600 text-white rounded-full px-8"
             >
               <Play className="mr-2 h-5 w-5" />
