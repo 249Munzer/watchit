@@ -82,6 +82,7 @@ export default function ContentCard({ content, type, onClick, showRemove = false
     <Card 
       className="group relative overflow-hidden rounded-xl bg-gray-900 border-gray-800 hover-lift cursor-pointer"
       data-testid={`content-card-${content.id || content.mal_id}`}
+      onClick={onClick}
     >
       <div className="relative aspect-[2/3]">
         <img
